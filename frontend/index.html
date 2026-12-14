@@ -20,8 +20,7 @@
 <div id="mask"></div>
 <nav id="menu" aria-label="Main menu">
   <button data-home>Home</button>
-  <button data-soon>About me</button>
-  <button data-term>Terminal</button>
+  <button data-about>About me</button>
   <a href="https://github.com/CyueX7" target="_blank" rel="noopener">GitHub</a>
 </nav>
 
@@ -29,22 +28,21 @@
   <!-- 頭像：把照片命名為 avatar.jpg，和 index.html 放在同一個資料夾 -->
   <button class="avatar" id="avatar" aria-label="Avatar"><span>x7</span></button>
   <div>
-  <p id="greet"></p>
   <h1><span class="glitch">Cyue.x7 Home Page</span></h1>
   <p>Hello World O.o</p>
   </div>
 </main>
 <footer>Copyright © 2023-<span id="year">2026</span> cyue.x7 All rights reserved</footer>
-<div id="term" role="dialog" aria-label="Terminal" hidden>
-  <header><span>visitor@x7lab: ~</span><button id="tclose" aria-label="Close">×</button></header>
-  <div id="tout" aria-live="polite"></div>
-  <label>visitor@x7lab:~$<input id="tin" autocomplete="off" autocapitalize="off" spellcheck="false"></label>
-</div>
-<div id="toast" role="status"></div>
+<dialog id="about" aria-labelledby="about-title">
+  <button id="about-close" aria-label="Close">×</button>
+  <h2 id="about-title">Cyue.x7</h2>
+  <!-- 在這裡改成你的自我介紹 -->
+  <p>Hello World O.o</p>
+  <a href="https://github.com/CyueX7" target="_blank" rel="noopener">github.com/CyueX7</a>
+</dialog>
 
 <script src="js/app.js?v=dev"></script>
 <script src="js/space.js?v=dev"></script>
-<script src="js/terminal.js?v=dev"></script>
 
 </body>
 </html>
