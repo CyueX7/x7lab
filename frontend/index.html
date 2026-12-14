@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>x7lab｜Home</title>
+<meta name="description" content="Cyue.x7 Home Page">
+<meta name="theme-color" content="#060608">
+<meta property="og:title" content="Cyue.x7 Home Page">
+<meta property="og:description" content="Hello World O.o">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://x7lab.net/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23e4e4e7'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='sans-serif' font-size='14' font-weight='700' fill='%23060608'%3Ex7%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css?v=dev">
+</head>
+<body>
+<canvas id="dots" aria-hidden="true"></canvas>
+
+<button id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
+<div id="mask"></div>
+<nav id="menu" aria-label="Main menu">
+  <button data-home>Home</button>
+  <button data-soon>About me</button>
+  <button data-term>Terminal</button>
+  <a href="https://github.com/CyueX7" target="_blank" rel="noopener">GitHub</a>
+</nav>
+
+<main>
+  <!-- 頭像：把照片命名為 avatar.jpg，和 index.html 放在同一個資料夾 -->
+  <button class="avatar" id="avatar" aria-label="Avatar"><span>x7</span></button>
+  <div>
+  <p id="greet"></p>
+  <h1><span class="glitch">Cyue.x7 Home Page</span></h1>
+  <p>Hello World O.o</p>
+  </div>
+</main>
+<footer>Copyright © 2023-<span id="year">2026</span> cyue.x7 All rights reserved</footer>
+<div id="term" role="dialog" aria-label="Terminal" hidden>
+  <header><span>visitor@x7lab: ~</span><button id="tclose" aria-label="Close">×</button></header>
+  <div id="tout" aria-live="polite"></div>
+  <label>visitor@x7lab:~$<input id="tin" autocomplete="off" autocapitalize="off" spellcheck="false"></label>
+</div>
+<div id="toast" role="status"></div>
+
+<script src="js/app.js?v=dev"></script>
+<script src="js/space.js?v=dev"></script>
+<script src="js/terminal.js?v=dev"></script>
+
+</body>
+</html>

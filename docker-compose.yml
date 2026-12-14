@@ -1,0 +1,8 @@
+services:
+  api:
+    image: node:22-alpine
+    command: node /app/server.js
+    volumes: ["./backend:/app:ro"]
+    network_mode: host   # 才能連到本機的 Uptime Kuma；API 只監聽 127.0.0.1:3100
+    env_file: .env
+    restart: unless-stopped

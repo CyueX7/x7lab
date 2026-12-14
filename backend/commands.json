@@ -1,0 +1,5 @@
+{
+  "whoami": {"desc": "who are you", "output": "visitor"},
+  "about": {"desc": "about me", "output": "Cyue.x7 — Hello World O.o"},
+  "github": {"desc": "my GitHub", "output": "https://github.com/CyueX7"}
+}
